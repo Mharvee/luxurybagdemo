@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Bags by Amah — Timeless Handbags, Effortless Elegance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ ANNOUNCEMENT BAR ============ -->
+<div class="announce-bar">
+  <p>Complimentary worldwide shipping on orders over $500 &nbsp;·&nbsp; Presented by appointment &amp; online</p>
+</div>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="nav-wrap">
+    <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links nav-links-left">
+      <a href="#shop">Shop</a>
+      <a href="#new-arrivals">New Arrivals</a>
+      <a href="#story">About</a>
+    </nav>
+
+    <a href="#top" class="logo">
+      <span class="logo-mark">A</span>
+      <span class="logo-text">Luxury&nbsp;Bags<em>by&nbsp;Amah</em></span>
+    </a>
+
+    <nav class="nav-links nav-links-right">
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+      <button class="icon-btn" id="cartBtn" aria-label="Shopping bag">
+        <svg width="20" height="22" viewBox="0 0 20 22" fill="none"><path d="M5 6V4.5a5 5 0 0110 0V6" stroke="currentColor" stroke-width="1.3"/><rect x="1" y="6" width="18" height="14.5" rx="1.5" stroke="currentColor" stroke-width="1.3"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#top">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#new-arrivals">New Arrivals</a>
+    <a href="#story">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1400&q=80" alt="Amah signature handbag in warm leather, studio lit">
+      <svg class="hero-stitch" viewBox="0 0 400 600" preserveAspectRatio="none" aria-hidden="true">
+        <path id="stitchPath" d="M20,10 C120,150 60,300 200,350 C320,390 260,520 380,590" fill="none" stroke="#B08D4E" stroke-width="1.5" stroke-dasharray="6 7"/>
+      </svg>
+    </div>
+    <div class="hero-copy">
+      <p class="eyebrow">The Amah Collection — Est. Lagos</p>
+      <h1>Luxury You<br><em>Can&nbsp;Carry.</em></h1>
+      <p class="hero-sub">Timeless handbags designed to elevate every look and make every moment feel extraordinary.</p>
+      <div class="hero-actions">
+        <a href="#shop" class="btn btn-dark">Shop Collection</a>
+        <a href="#new-arrivals" class="btn btn-line">Explore New Arrivals</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="stitch-divider"><svg viewBox="0 0 1200 24" preserveAspectRatio="none"><line x1="0" y1="12" x2="1200" y2="12" stroke="#B08D4E" stroke-width="1" stroke-dasharray="8 8"/></svg></div>
+
+  <!-- ============ FEATURED COLLECTIONS ============ -->
+  <section class="collections" id="collections">
+    <div class="section-head reveal">
+      <p class="eyebrow">Shop by Mood</p>
+      <h2>Featured Collections</h2>
+    </div>
+    <div class="collection-grid">
+      <article class="collection-card reveal">
+        <div class="collection-img"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80" alt="Everyday Luxury collection bag"></div>
+        <div class="collection-info">
+          <h3>Everyday Luxury</h3>
+          <a href="#shop" class="text-link">Explore Collection →</a>
+        </div>
+      </article>
+      <article class="collection-card reveal">
+        <div class="collection-img"><img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=800&q=80" alt="Statement Bags collection"></div>
+        <div class="collection-info">
+          <h3>Statement Bags</h3>
+          <a href="#shop" class="text-link">Explore Collection →</a>
+        </div>
+      </article>
+      <article class="collection-card reveal">
+        <div class="collection-img"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80" alt="Evening Elegance collection"></div>
+        <div class="collection-info">
+          <h3>Evening Elegance</h3>
+          <a href="#shop" class="text-link">Explore Collection →</a>
+        </div>
+      </article>
+      <article class="collection-card reveal">
+        <div class="collection-img"><img src="https://images.unsplash.com/photo-1614179689702-355944cd0918?auto=format&fit=crop&w=800&q=80" alt="New Arrivals collection"></div>
+        <div class="collection-info">
+          <h3>New Arrivals</h3>
+          <a href="#new-arrivals" class="text-link">Explore Collection →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED BAGS ============ -->
+  <section class="shop" id="shop">
+    <div class="section-head reveal">
+      <p class="eyebrow">The Edit</p>
+      <h2>Featured Bags</h2>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+      <!-- product cards injected identically here + via markup for graceful no-js -->
+      <article class="product-card reveal" data-name="The Amah Classic" data-price="480">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=700&q=80" alt="The Amah Classic handbag">
+          <button class="quick-view" data-name="The Amah Classic" data-price="480" data-img="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=80" data-desc="Our founding silhouette — structured calfskin with brushed gold hardware, sized for everyday grace.">Quick View</button>
+        </div>
+        <h3>The Amah Classic</h3>
+        <p class="price">$480</p>
+        <button class="btn btn-dark btn-small add-to-bag" data-name="The Amah Classic">Add to Bag</button>
+      </article>
+
+      <article class="product-card reveal" data-name="The Ivory Muse" data-price="520">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1495121605193-b116b5b9c5fe?auto=format&fit=crop&w=700&q=80" alt="The Ivory Muse handbag">
+          <button class="quick-view" data-name="The Ivory Muse" data-price="520" data-img="https://images.unsplash.com/photo-1495121605193-b116b5b9c5fe?auto=format&fit=crop&w=900&q=80" data-desc="Soft ivory leather with a top-handle frame, lined in signature Amah gold satin.">Quick View</button>
+        </div>
+        <h3>The Ivory Muse</h3>
+        <p class="price">$520</p>
+        <button class="btn btn-dark btn-small add-to-bag" data-name="The Ivory Muse">Add to Bag</button>
+      </article>
+
+      <article class="product-card reveal" data-name="The Noir Statement" data-price="610">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=700&q=80" alt="The Noir Statement handbag">
+          <button class="quick-view" data-name="The Noir Statement" data-price="610" data-img="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=900&q=80" data-desc="A sculptural black evening bag with a hand-polished gold clasp. Built to be noticed.">Quick View</button>
+        </div>
+        <h3>The Noir Statement</h3>
+        <p class="price">$610</p>
+        <button class="btn btn-dark btn-small add-to-bag" data-name="The Noir Statement">Add to Bag</button>
+      </article>
+
+      <article class="product-card reveal" data-name="The Gold Hour Bag" data-price="695">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=80" alt="The Gold Hour Bag handbag">
+          <button class="quick-view" data-name="The Gold Hour Bag" data-price="695" data-img="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80" data-desc="Metallic gold-dust leather that catches candlelight — our most requested evening piece.">Quick View</button>
+        </div>
+        <h3>The Gold Hour Bag</h3>
+        <p class="price">$695</p>
+        <button class="btn btn-dark btn-small add-to-bag" data-name="The Gold Hour Bag">Add to Bag</button>
+      </article>
+
+      <article class="product-card reveal" data-name="The Everyday Icon" data-price="430">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1513094735237-8f2714d57c13?auto=format&fit=crop&w=700&q=80" alt="The Everyday Icon handbag">
+          <button class="quick-view" data-name="The Everyday Icon" data-price="430" data-img="https://images.unsplash.com/photo-1513094735237-8f2714d57c13?auto=format&fit=crop&w=900&q=80" data-desc="A relaxed crossbody in pebbled beige leather — light enough for daily wear, refined enough for anywhere.">Quick View</button>
+        </div>
+        <h3>The Everyday Icon</h3>
+        <p class="price">$430</p>
+        <button class="btn btn-dark btn-small add-to-bag" data-name="The Everyday Icon">Add to Bag</button>
+      </article>
+
+      <article class="product-card reveal" data-name="The Signature Tote" data-price="560">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=700&q=80" alt="The Signature Tote handbag">
+          <button class="quick-view" data-name="The Signature Tote" data-price="560" data-img="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=900&q=80" data-desc="Roomy, structured, and finished in saddle-tan leather with the Amah gold monogram stamp.">Quick View</button>
+        </div>
+        <h3>The Signature Tote</h3>
+        <p class="price">$560</p>
+        <button class="btn btn-dark btn-small add-to-bag" data-name="The Signature Tote">Add to Bag</button>
+      </article>
+    </div>
+  </section>
+
+  <div class="stitch-divider"><svg viewBox="0 0 1200 24" preserveAspectRatio="none"><line x1="0" y1="12" x2="1200" y2="12" stroke="#B08D4E" stroke-width="1" stroke-dasharray="8 8"/></svg></div>
+
+  <!-- ============ BRAND STORY ============ -->
+  <section class="story" id="story">
+    <div class="story-image reveal">
+      <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80" alt="Amah handbag craftsmanship detail">
+    </div>
+    <div class="story-copy reveal">
+      <p class="eyebrow">Our Story</p>
+      <h2>Crafted for the Woman Who Carries Confidence</h2>
+      <p>Luxury Bags by Amah began with a simple belief: a handbag should feel like an extension of the woman who carries it. Each piece in our collection is carefully selected for its craftsmanship, its materials, and the quiet confidence it brings to any room you walk into.</p>
+      <p>From Lagos to the world, we curate handbags for women who value elegance without excess — quality that speaks softly, and style that never goes out of season.</p>
+      <a href="#shop" class="text-link">Discover the Collection →</a>
+    </div>
+  </section>
+
+  <!-- ============ WHY SHOP WITH US ============ -->
+  <section class="why-us">
+    <div class="section-head reveal">
+      <p class="eyebrow">The Amah Promise</p>
+      <h2>Why Shop With Us</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-icon"><svg width="34" height="34" viewBox="0 0 34 34" fill="none"><path d="M17 3l4 8 9 1-6.5 6.5 1.5 9-8-4.5-8 4.5 1.5-9L4 12l9-1 4-8z" stroke="currentColor" stroke-width="1.2"/></svg></div>
+        <h3>Carefully Curated Luxury</h3>
+        <p>Every bag is hand-selected for craftsmanship, character, and lasting appeal.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon"><svg width="34" height="34" viewBox="0 0 34 34" fill="none"><path d="M17 4l12 5v8c0 8-5 13-12 15-7-2-12-7-12-15V9l12-5z" stroke="currentColor" stroke-width="1.2"/></svg></div>
+        <h3>Premium Quality</h3>
+        <p>Full-grain leathers, reinforced stitching, and hardware built to age beautifully.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon"><svg width="34" height="34" viewBox="0 0 34 34" fill="none"><rect x="7" y="14" width="20" height="15" rx="2" stroke="currentColor" stroke-width="1.2"/><path d="M11 14v-3a6 6 0 0112 0v3" stroke="currentColor" stroke-width="1.2"/></svg></div>
+        <h3>Secure Shopping</h3>
+        <p>Encrypted checkout and trusted payment partners, every single time.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon"><svg width="34" height="34" viewBox="0 0 34 34" fill="none"><circle cx="17" cy="17" r="13" stroke="currentColor" stroke-width="1.2"/><path d="M4 17h26M17 4c3.5 3.5 5 8 5 13s-1.5 9.5-5 13c-3.5-3.5-5-8-5-13s1.5-9.5 5-13z" stroke="currentColor" stroke-width="1.2"/></svg></div>
+        <h3>Nationwide &amp; Worldwide Delivery</h3>
+        <p>From Lagos to London to Los Angeles — Amah travels with you.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-head reveal">
+      <p class="eyebrow">Client Notes</p>
+      <h2>What Our Clients Say</h2>
+    </div>
+    <div class="testimonial-grid">
+      <blockquote class="testimonial-card reveal">
+        <p>"The Gold Hour Bag stopped an entire room. I've never had a piece feel this considered — from the box to the buckle."</p>
+        <cite>— Chiamaka O., Lagos</cite>
+      </blockquote>
+      <blockquote class="testimonial-card reveal">
+        <p>"I own three Amah bags now. The leather ages more beautifully every year. This is what luxury should feel like."</p>
+        <cite>— Folasade A., Abuja</cite>
+      </blockquote>
+      <blockquote class="testimonial-card reveal">
+        <p>"Shipped to London in four days, wrapped like a gift. The Everyday Icon has not left my shoulder since."</p>
+        <cite>— Grace N., London</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ============ SOCIAL GALLERY ============ -->
+  <section class="gallery">
+    <div class="section-head reveal">
+      <p class="eyebrow">@luxurybagsbyamah</p>
+      <h2>Carried, Styled, Loved</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=500&q=80" alt="Amah bag styled outfit"></div>
+      <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=500&q=80" alt="Amah bag on marble table"></div>
+      <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=500&q=80" alt="Amah bag detail shot"></div>
+      <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1524498387952-d92264929b52?auto=format&fit=crop&w=500&q=80" alt="Amah bag lifestyle shot"></div>
+      <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1548863227-3af567fc3b27?auto=format&fit=crop&w=500&q=80" alt="Amah bag with accessories"></div>
+      <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&w=500&q=80" alt="Amah bag street style"></div>
+    </div>
+    <p class="gallery-cta reveal">Tag <strong>@luxurybagsbyamah</strong> to be featured — follow along for new arrivals &amp; styling notes.</p>
+  </section>
+
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="newsletter" id="new-arrivals">
+    <div class="newsletter-inner reveal">
+      <p class="eyebrow">Join the List</p>
+      <h2>Stay Close to Luxury</h2>
+      <p>Be the first to know about new arrivals, exclusive collections, and members-only updates from Amah.</p>
+      <form id="newsletterForm" class="newsletter-form" novalidate>
+        <input type="email" id="newsletterEmail" placeholder="Enter your email address" required aria-label="Email address">
+        <button type="submit" class="btn btn-gold">Subscribe</button>
+      </form>
+      <p class="form-msg" id="newsletterMsg" role="status"></p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer" id="contact">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#top" class="logo">
+        <span class="logo-mark">A</span>
+        <span class="logo-text">Luxury&nbsp;Bags<em>by&nbsp;Amah</em></span>
+      </a>
+      <p>Handbags designed in the spirit of quiet confidence. Lagos-born, worn worldwide.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#shop">Shop</a>
+      <a href="#new-arrivals">New Arrivals</a>
+      <a href="#story">About</a>
+      <a href="#testimonials">Reviews</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>Victoria Island, Lagos, Nigeria</p>
+      <p>hello@luxurybagsbyamah.com</p>
+      <p>+234 800 000 0000</p>
+    </div>
+    <div class="footer-col">
+      <h4>Follow</h4>
+      <div class="social-icons">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Pinterest">PIN</a>
+        <a href="#" aria-label="TikTok">TT</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Luxury Bags by Amah. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ============ QUICK VIEW MODAL ============ -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <div class="modal-img"><img id="modalImg" src="" alt=""></div>
+    <div class="modal-info">
+      <p class="eyebrow" id="modalEyebrow">The Edit</p>
+      <h3 id="modalTitle"></h3>
+      <p class="price" id="modalPrice"></p>
+      <p id="modalDesc"></p>
+      <button class="btn btn-dark" id="modalAdd">Add to Bag</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ CART TOAST ============ -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

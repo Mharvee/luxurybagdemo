@@ -90,15 +90,6 @@ p{ margin:0; }
 .btn-gold:hover{ background:transparent; color:var(--gold); }
 .btn-small{ padding:11px 22px; font-size:11px; width:100%; }
 
-/* ---------- Announcement bar ---------- */
-.announce-bar{
-  background:var(--ink);
-  color:var(--beige);
-  text-align:center;
-  font-size:12px;
-  letter-spacing:.05em;
-  padding:9px 16px;
-}
 
 /* ---------- Header / nav ---------- */
 .site-header{
